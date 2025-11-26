@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BLOG TASK</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+      }
+      .blog-header{
+        text-align: center;  
+      }
+      .blogs .first {
+        background-color: black;
+        border: 1px solid black;
+        width: 400px;
+        border-radius: 10px;
+        margin-right: 20px;
+      }.blogs .second {
+        background-color: yellow;
+        border: 1px solid black;
+        width: 400px;
+        border-radius: 10px;
+        margin-right: 20px;
+      }.blogs .third {
+        background-color: whitesmoke;
+        border: 1px solid black;
+        width: 400px;
+        border-radius: 10px;
+        margin-right: 20px;
+      }
+      .first .card-header {
+        background-image: url("https://images.unsplash.com/photo-1622630998477-20aa696ecb05?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y3J5cHRvY3VycmVuY2llc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 300px;
+        width: 100%;
+        padding: 20px;
+      }.second .card-header {
+        background-image: url("https://images.unsplash.com/photo-1534361960057-19889db9621e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHB1cHB5fGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 300px;
+        width: 100%;
+        padding: 20px;
+      }.third .card-header {
+        background-image: url("https://images.unsplash.com/photo-1634193944924-18f637999e59?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fG1hbWElMjBiZWFyfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 300px;
+        width: 100%;
+        padding: 20px;
+      }
+      .card-header h2 {
+        color: gold;
+        font-size: xx-large;
+        font-weight: bolder;
+        font-style: oblique;
+        font: bold;
+      }.second .card-header h2 {
+        color: olivedrab;
+        font-size: xx-large;
+        font-weight: bolder;
+        font-style: oblique;
+        font: bold;
+      }.third .card-header h2 {
+        color: lightskyblue;
+        font-size: xx-large;
+        font-weight: bolder;
+        font-style: oblique;
+        font: bold;
+      }
+      .first .card-header p {
+        color: bisque;
+        font-size: medium;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-style: italic;
+      }
+      .second .card-header p {
+        color: green;
+        font-size: medium;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-style: italic;
+      }
+      .third .card-header p {
+        color: white;
+        font-size: medium;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-style: italic;
+      }
+      .first .card-body .author {
+        color: bisque;
+        padding: 10px;
+      }
+      .second .card-body .author {
+        color: blue;
+        padding: 10px;
+      }
+      .third .card-body .author {
+        color: black;
+        padding: 10px;
+      }
+      .first .card-body .card-date {
+        color: bisque;
+        padding: 10px;
+      }
+      .second .card-body .card-date {
+        color: black;
+        padding: 10px;
+      }
+      .third .card-body .card-date {
+        color: black;
+        padding: 10px;
+      }
+      .title:hover {
+        color: red;
+      }
+      .blogs {
+        display: flex;
+        padding: 30px;
+      }
+      .blogs .first {
+        padding: 0px 10px;
+      }
+      .card-header h2:hover{
+        color: coral;
+      }
+      .first{
+        box-shadow: 20px;
+        color: gray;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+        <div class="blog-header"><h1>Blog Card Styling</h1></div>
+    </header>
+    <section class="blogs">
+      <div class="first">
+        <div class="card-header">
+          <h2>crypto daily alpha</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="card-body">
+          <div class="author"><h2>Alexandre Dumas</h2></div>
+          <div class="card-date">Date: Oct 25, 2025</div>
+        </div>
+        <footer class="card-footer">
+          <div id="footer">
+            <button><a href="read">read more</a></button>
+          </div>
+        </footer>
+      </div>
+      <div class="second">
+        <div class="card-header">
+          <h2>PAWPY</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="card-body">
+          <div class="author"><h2>KIEKIE</h2></div>
+          <div class="card-date">Date: June 28, 2025</div>
+        </div>
+        <footer class="card-footer">
+          <div class="footer">
+            <button><a href="read">read more</a></button>
+          </div>
+        </footer>
+      </div>
+      <div class="third">
+        <div class="card-header">
+          <h2>Christinah A.C UPDATE</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="card-body">
+          <div class="author"><h2>CHRISTIANAH</h2></div>
+          <div class="card-date">Date: Sep 17, 2025</div>
+        </div>
+        <footer class="card-footer">
+          <div class="footer">
+            <button><a href="read">read more</a></button>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </body>
+</html>
